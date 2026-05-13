@@ -1,0 +1,12 @@
+﻿label,category,dtxsid,preferredName,casrn,common_abbreviation
+PFDA,legacy_regulated,DTXSID3031860,Perfluorodecanoic acid,335-76-2,PFDA
+PFDoA,legacy_regulated,DTXSID8031861,Perfluorododecanoic acid,307-55-1,PFDoA
+PFHxS,legacy_regulated,DTXSID7040150,Perfluorohexanesulfonic acid,355-46-4,PFHxS
+PFNA,legacy_regulated,DTXSID8031863,Perfluorononanoic acid,375-95-1,PFNA
+PFOA,legacy_regulated,DTXSID8031865,Perfluorooctanoic acid,335-67-1,PFOA
+PFOS,legacy_regulated,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,PFOS
+PFBA,short_chain_or_replacement,DTXSID4059916,Perfluorobutanoic acid,375-22-4,PFBA
+PFBS,short_chain_or_replacement,DTXSID5030030,Perfluorobutanesulfonic acid,375-73-5,PFBS
+PFHxA,short_chain_or_replacement,DTXSID3031862,Perfluorohexanoic acid,307-24-4,PFHxA
+PFPeA,short_chain_or_replacement,DTXSID6062599,Perfluoropentanoic acid,2706-90-3,PFPeA
+PFPrA,short_chain_or_replacement,DTXSID8059970,Perfluoropropanoic acid,422-64-0,PFPrA

@@ -1,0 +1,5 @@
+﻿endpoint_id,endpoint_group,endpoint_type,status,source,notes
+hazard_proxy_primary,hazard,regression,available_now,EPA CompTox bioactivity summary,Primary modeling endpoint for the first build.
+hazard_high_flag,hazard,classification,available_now,Derived from hazard_proxy_primary top quartile,Useful for screening-style high-risk flagging.
+soil_sorption_logKd_or_logKoc,environmental_behavior,regression,needs_literature_extraction,Numeric extraction from sorption literature,Primary ES&T environmental behavior endpoint.
+plant_uptake_or_bioaccumulation,environmental_behavior,regression_or_classification,needs_literature_extraction,Numeric extraction from uptake or accumulation papers,Optional strengthening endpoint if extraction yield is high.

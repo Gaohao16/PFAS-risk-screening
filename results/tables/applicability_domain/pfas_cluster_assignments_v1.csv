@@ -1,0 +1,475 @@
+﻿dtxsid,preferredName,casrn,common_abbreviation,structural_class,cluster_id,cluster_label,pca1,pca2
+DTXSID50382621,7:3 Fluorotelomer alcohol,25600-66-2,7:3 FTOH,fluorotelomer_alcohol,3,mid-chain alcohols & fluorotelomers (C3),1.5238866323743498,-0.6018109275063014
+DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,,other,1,mid-chain ether-containing PFAS (C1),0.20819324729061284,2.8774738564255506
+DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,,ether_carboxylate,4,mid-chain carboxylates with ether motifs (C4),3.745547003081458,3.901117770846572
+DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,,other,5,long-chain ether-containing PFAS (C5),-0.8016061133210495,1.4988551456306793
+DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),2.040524827622638,0.882740288301768
+DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,,sulfonamide,2,mid-chain sulfonates & sulfonamides (C2),2.630541500298436,2.1243474086292444
+DTXSID8051419,"N-[(Perfluorooctylsulfonamido)propyl]-N,N,N-trimethylammonium iodide",1652-63-7,,sulfonamide,2,mid-chain sulfonates & sulfonamides (C2),3.8144262320725555,2.4932148705146293
+DTXSID3031860,Perfluorodecanoic acid,335-76-2,PFDA,carboxylate,0,long-chain unsubstituted PFAS (C0),2.7822013201457825,0.7316760329926646
+DTXSID40380797,"1H,1H-Perfluoro-3,6,9-trioxadecan-1-ol",147492-57-7,,other,4,mid-chain carboxylates with ether motifs (C4),1.0816049885222965,2.751781481804479
+DTXSID6027426,N-Ethyl-N-(2-hydroxyethyl)perfluorooctane sulfonamide,1691-99-2,,sulfonamide,2,mid-chain sulfonates & sulfonamides (C2),3.918812170401556,3.4218938495419615
+DTXSID8031863,Perfluorononanoic acid,375-95-1,PFNA,carboxylate,4,mid-chain carboxylates with ether motifs (C4),1.9766264083517013,0.8475424611946094
+DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,PFOS,sulfonate,2,mid-chain sulfonates & sulfonamides (C2),2.4506292008894195,2.0931684384591596
+DTXSID70381151,Perfluorooctanamidine,307-31-3,,other,3,mid-chain alcohols & fluorotelomers (C3),1.0074251383823472,0.3079848640348402
+DTXSID1032646,N-Ethylperfluorooctane sulfonamide,4151-50-2,,sulfonamide,2,mid-chain sulfonates & sulfonamides (C2),3.1774448306647414,1.8502162964039903
+DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,PFUnA,carboxylate,0,long-chain unsubstituted PFAS (C0),3.58581501472072,0.6183108564507794
+DTXSID50469320,Perfluorohexanesulfonamide,41997-13-1,,sulfonamide,2,mid-chain sulfonates & sulfonamides (C2),1.0512186337426972,2.317162567494423
+DTXSID7029904,Fluorotelomer alcohol 8:2,678-39-7,8:2 FTOH,fluorotelomer_alcohol,3,mid-chain alcohols & fluorotelomers (C3),2.0127895939404294,-0.7203953219019347
+DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,,other,2,mid-chain sulfonates & sulfonamides (C2),2.2328480134757287,-0.018124107726930246
+DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,,sulfonate,2,mid-chain sulfonates & sulfonamides (C2),1.9632727289589842,2.4507060956702893
+DTXSID70379295,"3H-Perfluoro-2,2,4,4-tetrahydroxypentane",77953-71-0,,other,3,mid-chain alcohols & fluorotelomers (C3),-1.5961426929826934,5.270987284243246
+DTXSID60892443,Sodium perfluorodecanesulfonate,2806-15-7,,sulfonate,2,mid-chain sulfonates & sulfonamides (C2),3.5466970225634538,2.2533293650938875
+DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,,other,0,long-chain unsubstituted PFAS (C0),2.187450483662874,-0.04892165203126536
+DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,,phosphate,0,long-chain unsubstituted PFAS (C0),5.287961032371971,2.541133633286578
+DTXSID00190950,6:1 Fluorotelomer alcohol,375-82-6,6:1 FTOH,fluorotelomer_alcohol,3,mid-chain alcohols & fluorotelomers (C3),0.11825930558662041,-0.4176602560494292
+DTXSID30170109,"3,3-Bis(trifluoromethyl)-2-propenoic acid",1763-28-6,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-2.6275186382968316,1.9843133332399197
+DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,PFHpS,sulfonate,2,mid-chain sulfonates & sulfonamides (C2),1.6602353699242771,2.1903905842687528
+DTXSID1067629,N-Methylperfluorooctanesulfonamide,31506-32-8,,sulfonamide,2,mid-chain sulfonates & sulfonamides (C2),2.8688252904428837,1.8367824938874562
+DTXSID80375107,11:1 Fluorotelomer alcohol,423-65-4,11:1 FTOH,fluorotelomer_alcohol,0,long-chain unsubstituted PFAS (C0),4.106848344776004,-0.9444993039475976
+DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,,carboxylate,0,long-chain unsubstituted PFAS (C0),5.188969106569292,0.3967754106609785
+DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,,other,2,mid-chain sulfonates & sulfonamides (C2),0.36570303281667965,1.3003245706126927
+DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,,other,0,long-chain unsubstituted PFAS (C0),-0.3794295075554887,-2.5584855560915267
+DTXSID00192353,8:2 Fluorotelomer sulfonic acid,39108-34-4,8:2 FTSA,fluorotelomer_sulfonate,2,mid-chain sulfonates & sulfonamides (C2),3.3018253746933897,3.029570911011241
+DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,,other,1,mid-chain ether-containing PFAS (C1),0.986580757773584,2.082870595969137
+DTXSID7040150,Perfluorohexanesulfonic acid,355-46-4,PFHxS,sulfonate,2,mid-chain sulfonates & sulfonamides (C2),0.8713063343336815,2.2859835973243383
+DTXSID8031865,Perfluorooctanoic acid,335-67-1,PFOA,carboxylate,4,mid-chain carboxylates with ether motifs (C4),1.1683548228812943,0.9668481104291359
+DTXSID3066215,(Heptafluorobutanoyl)pivaloylmethane,17587-22-3,,other,1,mid-chain ether-containing PFAS (C1),-1.0154421065964765,0.350751296369228
+DTXSID5044572,Fluorotelomer alcohol 6:2,647-42-7,6:2 FTOH,fluorotelomer_alcohol,3,mid-chain alcohols & fluorotelomers (C3),0.40475673804357426,-0.49564916105819834
+DTXSID90382620,3-(Perfluoroheptyl)propanoic acid,812-70-4,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),1.8043953970136244,0.9688448217839313
+DTXSID8037708,Ammonium perfluorooctanoate,3825-26-1,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),1.2319368609186747,2.1107285546975523
+DTXSID7027831,N-Methyl-N-(2-hydroxyethyl)perfluorooctanesulfonamide,24448-09-7,,sulfonamide,2,mid-chain sulfonates & sulfonamides (C2),3.595402635670638,3.424909351074987
+DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,,carboxylate,0,long-chain unsubstituted PFAS (C0),5.9890914034574,0.2878630117996389
+DTXSID3037709,Potassium perfluorohexanesulfonate,3871-99-6,,sulfonate,2,mid-chain sulfonates & sulfonamides (C2),0.3839498624032459,2.6435212545354676
+DTXSID7047566,Perfluoro-1-iodohexane,355-43-1,,other,0,long-chain unsubstituted PFAS (C0),-0.08522367153360381,-2.786215046208539
+DTXSID1037303,Perfluoroheptanoic acid,375-85-9,PFHpA,carboxylate,4,mid-chain carboxylates with ether motifs (C4),0.35623084644470904,1.0910669325673505
+DTXSID20874028,"2H,2H,3H,3H-Perfluorooctanoic acid",914637-49-3,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),0.16594033745674983,1.2313863294877379
+DTXSID5059828,1-Iodopentadecafluoroheptane,335-58-0,,other,0,long-chain unsubstituted PFAS (C0),0.7037053640569921,-2.8818080592641246
+DTXSID60663110,Perfluoro-4-isopropoxybutanoic acid,801212-59-9,,ether_carboxylate,4,mid-chain carboxylates with ether motifs (C4),0.508723308632935,2.2805321681580204
+DTXSID80881157,"1-(Perfluorofluorooctyl)propane-2,3-diol",94159-84-9,,other,0,long-chain unsubstituted PFAS (C0),2.4803749029997157,1.1837806675740699
+DTXSID90174941,"3H,3H-Perfluoro-2,4-hexanedione",20825-07-4,,other,1,mid-chain ether-containing PFAS (C1),-1.7499032979737135,0.44074217076187905
+DTXSID30382063,"Perfluoro-3,6-dioxaheptanoic acid",151772-58-6,,ether_carboxylate,4,mid-chain carboxylates with ether motifs (C4),-0.6727364360313067,3.5537525219099058
+DTXSID20179883,2-(Perfluorohexyl)ethylphosphonic acid,252237-40-4,,phosphate,0,long-chain unsubstituted PFAS (C0),3.6799281764751153,2.765879794130315
+DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,,other,0,long-chain unsubstituted PFAS (C0),-1.1917952691388327,-2.4368264189718127
+DTXSID5059799,"1H,1H-Perfluorooctyl acrylate",307-98-2,,other,0,long-chain unsubstituted PFAS (C0),1.5188792122418124,-0.0013441788671514703
+DTXSID5067348,2-(Perfluorooctyl)ethyl acrylate,27905-45-9,,other,0,long-chain unsubstituted PFAS (C0),2.685410483703298,-0.1668715596735476
+DTXSID3031862,Perfluorohexanoic acid,307-24-4,PFHxA,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-0.46167171644114313,1.2226555140610973
+DTXSID5030030,Perfluorobutanesulfonic acid,375-73-5,PFBS,sulfonate,2,mid-chain sulfonates & sulfonamides (C2),-0.6977629646002297,2.4673948269114603
+DTXSID6067331,6:2 Fluorotelomer sulfonic acid,27619-97-2,6:2 FTSA,fluorotelomer_sulfonate,2,mid-chain sulfonates & sulfonamides (C2),1.693792518796535,3.254317071854978
+DTXSID60195123,Perfluorooctanamide,423-54-1,,other,3,mid-chain alcohols & fluorotelomers (C3),0.8876229276406076,-0.07654182802461137
+DTXSID70880230,"((2,2,3,3-Tetrafluoropropoxy)methyl)oxirane",19932-26-4,,other,1,mid-chain ether-containing PFAS (C1),-2.4856666574748476,0.29138575175486997
+DTXSID70880215,Perfluoro-2-methyl-3-oxahexanoic acid,13252-13-6,,ether_carboxylate,4,mid-chain carboxylates with ether motifs (C4),-0.3091792542529171,2.412120749651767
+DTXSID60377821,4:4 Fluorotelomer alcohol,3792-02-7,4:4 FTOH,fluorotelomer_alcohol,3,mid-chain alcohols & fluorotelomers (C3),-0.5861798193377725,-0.12784986979516796
+DTXSID20337446,2-(Perfluorooctyl)ethanthiol,34143-74-3,,other,0,long-chain unsubstituted PFAS (C0),2.1731938391663475,-1.436629142374838
+DTXSID9059832,"1H,1H,7H-Dodecafluoro-1-heptanol",335-99-9,,other,3,mid-chain alcohols & fluorotelomers (C3),-0.052126427630554494,-0.3104040096784986
+DTXSID00892442,"Perfluoro-2,5-dimethyl-3,6-dioxanonanoic acid",13252-14-7,,ether_carboxylate,4,mid-chain carboxylates with ether motifs (C4),2.360051953755954,3.0022059739251388
+DTXSID0060985,Hexafluoroglutaryl chloride,678-77-3,,other,1,mid-chain ether-containing PFAS (C1),-2.0036490219829526,0.5893684706640697
+DTXSID40204489,Perfluorooct-1-ene,559-14-8,,other,0,long-chain unsubstituted PFAS (C0),0.7383347478936214,-2.6366399247393146
+DTXSID80310730,Octafluoroadipamide,355-66-8,,other,3,mid-chain alcohols & fluorotelomers (C3),-1.3137160913246222,3.1730035604978153
+DTXSID70381090,"1H,1H,8H,8H-Perfluoro-3,6-dioxaoctane-1,8-diol",129301-42-4,,other,4,mid-chain carboxylates with ether motifs (C4),-0.6249367427049554,3.9442324959989516
+DTXSID50381992,"Bis(1H,1H-perfluoropropyl)amine",883498-76-8,,other,3,mid-chain alcohols & fluorotelomers (C3),-1.043189884835422,-1.053994981404341
+DTXSID80382093,2-Aminohexafluoropropan-2-ol,31253-34-6,,other,3,mid-chain alcohols & fluorotelomers (C3),-2.7139396087333028,1.5921875925873663
+DTXSID0059879,"1H,1H,5H-Perfluoropentanol",355-80-6,,other,3,mid-chain alcohols & fluorotelomers (C3),-1.6698269329994184,-0.0749055726583093
+DTXSID50229163,Trichloro((perfluorohexyl)ethyl)silane,78560-45-9,,other,0,long-chain unsubstituted PFAS (C0),1.1372381429715404,-2.7947509877525367
+DTXSID60500450,Perfluoro(4-methoxybutanoic acid),863090-89-5,,ether_carboxylate,4,mid-chain carboxylates with ether motifs (C4),-1.0199985373524658,2.572027595442207
+DTXSID50441560,"Methyl 2H,2H,3H,3H-perfluoroheptanoate",132424-36-3,,other,1,mid-chain ether-containing PFAS (C1),-0.7764595271684333,0.20254237636830885
+DTXSID10382147,"3-(Perfluoro-2-butyl)propane-1,2-diol",125070-38-4,,other,3,mid-chain alcohols & fluorotelomers (C3),-0.7626963089720024,1.6633082731263455
+DTXSID30378880,"2,2-Difluoroethyl triflate",74427-22-8,,other,2,mid-chain sulfonates & sulfonamides (C2),-2.2359208036523412,1.7660416973267337
+DTXSID1074915,Triethoxy((perfluorohexyl)ethyl)silane,51851-37-7,,other,0,long-chain unsubstituted PFAS (C0),2.920426357890789,0.3696815215469345
+DTXSID90371872,"1,8-Divinylperfluorooctane",35192-44-0,,other,0,long-chain unsubstituted PFAS (C0),1.7667366971222997,-2.422750173275599
+DTXSID70379270,1-Propenylperfluoropropane,355-95-3,,other,1,mid-chain ether-containing PFAS (C1),-2.427399955852571,-1.9217633612397995
+DTXSID3047558,2-(Perfluorohexyl)ethyl methacrylate,2144-53-8,,other,1,mid-chain ether-containing PFAS (C1),1.265459030092216,0.0625092817564206
+DTXSID3037707,Potassium perfluorobutanesulfonate,29420-49-3,,sulfonate,2,mid-chain sulfonates & sulfonamides (C2),-1.185119436530665,2.8249324841225896
+DTXSID4059916,Perfluorobutanoic acid,375-22-4,PFBA,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-2.1321483609084524,1.530051233181785
+DTXSID30891564,4:2 Fluorotelomer sulfonic acid,757124-72-4,4:2 FTSA,fluorotelomer_sulfonate,2,mid-chain sulfonates & sulfonamides (C2),0.07345538175348712,3.4927479478323815
+DTXSID60400587,Nonafluoropentanamide,13485-61-5,,other,3,mid-chain alcohols & fluorotelomers (C3),-1.5695519128865092,0.3226457720699489
+DTXSID6062599,Perfluoropentanoic acid,2706-90-3,PFPeA,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-1.2888200176458227,1.3660357105236955
+DTXSID5027140,Perfluorooctanesulfonyl fluoride,307-35-7,,other,2,mid-chain sulfonates & sulfonamides (C2),2.288696468183865,-0.04059659526560039
+DTXSID1062122,Fluorotelomer alcohol 4:2,2043-47-2,4:2 FTOH,fluorotelomer_alcohol,3,mid-chain alcohols & fluorotelomers (C3),-1.2155803989994738,-0.25721828508079425
+DTXSID8059970,Perfluoropropanoic acid,422-64-0,PFPrA,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-3.0078367882869776,1.7353374082308555
+DTXSID4059833,Perfluorohexanedioic acid,336-08-3,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-0.9046116364132947,4.201521291112714
+DTXSID3065586,(Perfluoropropyl)methyl methacrylate,13695-31-3,,other,1,mid-chain ether-containing PFAS (C1),-1.6158654519598772,0.5846747292042209
+DTXSID00379268,3:3 Fluorotelomer carboxylic acid,356-02-5,3:3 FTCA,fluorotelomer_alcohol,4,mid-chain carboxylates with ether motifs (C4),-1.5051004723529966,1.5328094502319245
+DTXSID4059912,Heptafluorobutyl iodide,374-98-1,,other,1,mid-chain ether-containing PFAS (C1),-2.280164460604127,-2.364876440357879
+DTXSID70880134,1-Pentafluoroethylethanol,374-40-3,,other,3,mid-chain alcohols & fluorotelomers (C3),-2.9718199749616225,0.10233939857429844
+DTXSID50892417,4H-Perfluorobutanoic acid,679-12-9,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-2.328900410867469,1.6666318691248607
+DTXSID3059927,Hexafluoroamylene glycol,376-90-9,,other,3,mid-chain alcohols & fluorotelomers (C3),-2.0686199577981026,1.8951178023741397
+DTXSID70191136,Perfluoro-3-methoxypropanoic acid,377-73-1,,ether_carboxylate,4,mid-chain carboxylates with ether motifs (C4),-1.863326880615094,2.7360431181002967
+DTXSID70276659,"Perfluoro-(2,5,8-trimethyl-3,6,9-trioxadodecanoic) acid",65294-16-8,,ether_carboxylate,4,mid-chain carboxylates with ether motifs (C4),5.002316425001581,3.6266834085243254
+DTXSID70366226,Perfluoropentanamide,355-81-7,,other,3,mid-chain alcohols & fluorotelomers (C3),-1.7539996816993333,0.44554169287935697
+DTXSID60377826,"1H,1H-Perfluoropentylamine",355-27-1,,other,3,mid-chain alcohols & fluorotelomers (C3),-1.558325470780227,-0.6866699634964506
+DTXSID60379901,(Perfluoro-5-methylhexyl)ethyl 2-methylprop-2-enoate,50836-66-3,,other,0,long-chain unsubstituted PFAS (C0),1.9752072839080574,-0.09397250867236524
+DTXSID40380257,3-(Perfluoroisopropyl)-2-propenoic acid,243139-64-2,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-2.0200212475833887,1.8465148166320355
+DTXSID10190946,Perfluorobutyraldehyde,375-02-0,,other,1,mid-chain ether-containing PFAS (C1),-2.546361585211083,-0.8432351067956734
+DTXSID10370988,Allyl perfluoroisopropyl ether,15242-17-8,,other,1,mid-chain ether-containing PFAS (C1),-2.221721317252589,-0.6765367852553887
+DTXSID90275806,3H-Perfluoro-4-hydroxy-3-penten-2-one,1694-30-0,,other,4,mid-chain carboxylates with ether motifs (C4),-2.689165165761293,1.7445284699247512
+DTXSID2044397,Trifluoromethanesulfonic acid,1493-13-6,,sulfonate,2,mid-chain sulfonates & sulfonamides (C2),-2.897563398673685,2.568452732121297
+DTXSID9059834,Perfluamine,338-83-0,,other,0,long-chain unsubstituted PFAS (C0),2.6234871992912727,-2.5222683116429168
+DTXSID7074616,"1H,1H,2H-Perfluoro-1-decene",21652-58-4,,other,0,long-chain unsubstituted PFAS (C0),1.535642353222132,-2.6520807526926578
+DTXSID50880218,"1H,1H,2H-Perfluorocyclopentane",15290-77-4,,other,5,long-chain ether-containing PFAS (C5),-2.636679048176701,-2.4025038412802435
+DTXSID9059919,1-Bromopentadecafluoroheptane,375-88-2,,other,0,long-chain unsubstituted PFAS (C0),0.6964210488904089,-2.8772818477804005
+DTXSID2060965,Heptafluorobutyramide,662-50-0,,other,3,mid-chain alcohols & fluorotelomers (C3),-2.4128802561491387,0.48666129472803843
+DTXSID80379781,Perfluorocyclohexanecarbonyl fluoride,6588-63-2,,other,5,long-chain ether-containing PFAS (C5),-0.8241101257295783,-1.388868867621564
+DTXSID20375106,"Perfluoro-3,6-dioxaoctane-1,8-dioic acid",55621-21-1,,ether_carboxylate,4,mid-chain carboxylates with ether motifs (C4),-0.2885280547987786,6.389238102498922
+DTXSID70400078,(Heptafluoropropyl)trimethylsilane,3834-42-2,,other,1,mid-chain ether-containing PFAS (C1),-2.0075303182993323,-2.276674214898637
+DTXSID00442840,2-(Trifluoromethoxy)ethyl trifluoromethanesulfonate,329710-76-1,,other,2,mid-chain sulfonates & sulfonamides (C2),-1.580923411204141,2.9504629199379777
+DTXSID6047575,(Perfluorobutyl)ethene,19430-93-4,,other,1,mid-chain ether-containing PFAS (C1),-1.7893565597915126,-2.060313679997373
+DTXSID8046614,Sevoflurane,28523-86-6,,other,1,mid-chain ether-containing PFAS (C1),-2.3897843736366964,-1.0898957904548205
+DTXSID0047583,Nonafluoro-1-iodobutane,423-39-2,,other,1,mid-chain ether-containing PFAS (C1),-1.6542929704675144,-2.604803816621417
+DTXSID0059794,Perfluorooctane,307-34-6,,other,0,long-chain unsubstituted PFAS (C0),1.3979781668948752,-2.9958836388702363
+DTXSID0061826,Perfluoropropyl trifluorovinyl ether,1623-05-8,,other,1,mid-chain ether-containing PFAS (C1),-1.4859159581623287,-0.9796556172475387
+DTXSID0036926,"Perfluoro-1,3-dimethylcyclohexane",335-27-3,,other,5,long-chain ether-containing PFAS (C5),0.2375954218430612,-3.03810494789049
+DTXSID0073118,Ethyl perfluorobutyl ether,163702-05-4,,other,1,mid-chain ether-containing PFAS (C1),-1.3014151821714015,-1.1618457690687545
+DTXSID20861913,Perfluorobutanesulfonyl fluoride,375-72-4,,other,2,mid-chain sulfonates & sulfonamides (C2),-0.8289349944403026,0.29941800535253127
+DTXSID4059914,3:1 Fluorotelomer alcohol,375-01-9,3:1 FTOH,fluorotelomer_alcohol,3,mid-chain alcohols & fluorotelomers (C3),-2.2924716624215704,-0.08200723426243214
+DTXSID5042326,Perfluoroisobutyl methyl ether,163702-08-7,,other,1,mid-chain ether-containing PFAS (C1),-1.6990208935068505,-1.2222166989879464
+DTXSID7059933,Perfluoro(N-methylmorpholine),382-28-5,,other,5,long-chain ether-containing PFAS (C5),-1.1858589082709359,-0.9489372627810665
+DTXSID7061982,Perfluoromethylcyclopentane,1805-22-7,,other,5,long-chain ether-containing PFAS (C5),-1.1193229761242423,-2.800832561091574
+DTXSID4059881,Methyl perfluorobutanoate,356-24-1,,other,1,mid-chain ether-containing PFAS (C1),-2.2681327257095854,0.3782459028052704
+DTXSID8052017,Perfluoro-3-(1H-perfluoroethoxy)propane,3330-15-2,,other,1,mid-chain ether-containing PFAS (C1),-0.9814289475574937,-1.4182479956563092
+DTXSID5073901,"1,1,1,3,3-Pentafluorobutane",406-58-6,,other,1,mid-chain ether-containing PFAS (C1),-3.158191660679914,-2.134429681241591
+DTXSID70870515,Pentafluoropropanoic anhydride,356-42-3,,other,1,mid-chain ether-containing PFAS (C1),-1.1920254759346913,1.458603788939295
+DTXSID20881338,3-Methoxyperfluoro(2-methylpentane),132182-92-4,,other,1,mid-chain ether-containing PFAS (C1),-0.21171144183876736,-1.4586021108974991
+DTXSID30880413,"3-(Perfluorohexyl)-1,2-epoxypropane",38565-52-5,,other,5,long-chain ether-containing PFAS (C5),0.4440379860072316,-1.420013129718899
+DTXSID5046516,Flurothyl,333-36-8,,other,1,mid-chain ether-containing PFAS (C1),-2.70257479570916,-0.9700224008065167
+DTXSID6061022,Perfluorosuccinic anhydride,699-30-9,,other,1,mid-chain ether-containing PFAS (C1),-3.5836613909488655,1.978011652324724
+DTXSID3059971,1-Bromoheptafluoropropane,422-85-5,,other,1,mid-chain ether-containing PFAS (C1),-2.435858367479227,-2.520975919622189
+DTXSID50218052,Perfluoroglutaryl difluoride,678-78-4,,other,1,mid-chain ether-containing PFAS (C1),-1.8550392691281012,0.5033693501857263
+DTXSID20335700,Methyl perfluorohexanoate,424-18-0,,other,1,mid-chain ether-containing PFAS (C1),-0.5949577904277547,0.07199777597196987
+DTXSID10461880,"1H,2H-Hexafluorocyclopentene",1005-73-8,,other,5,long-chain ether-containing PFAS (C5),-3.2045995464665955,-1.9244961748386435
+DTXSID20337466,5H-Perfluoropentanal,2648-47-7,,other,1,mid-chain ether-containing PFAS (C1),-1.8874810107612776,-0.8843547086443548
+DTXSID60379269,3-(Perfluoropropyl)propanol,679-02-7,,fluorotelomer_alcohol,3,mid-chain alcohols & fluorotelomers (C3),-1.737294776955401,-0.10214131699538037
+DTXSID90285748,Methyl perfluoroethyl ketone,374-41-4,,other,1,mid-chain ether-containing PFAS (C1),-3.22541925175945,-0.6590690709258745
+DTXSID10379850,6H-Perfluorohex-1-ene,1767-94-8,,other,1,mid-chain ether-containing PFAS (C1),-1.0878796760453946,-2.2382792867877765
+DTXSID0074059,"Difluoromethyl 1H,1H-perfluoropropyl ether",56860-81-2,,other,1,mid-chain ether-containing PFAS (C1),-2.273455355531565,-1.07336914112698
+DTXSID50379359,2-Vinylperfluorobutane,239795-57-4,,other,1,mid-chain ether-containing PFAS (C1),-1.9056855778966437,-2.076840329325213
+DTXSID70379730,5H-Octafluoropentanoyl fluoride,813-03-6,,other,1,mid-chain ether-containing PFAS (C1),-1.586704223843322,-0.9907239801259224
+DTXSID70481246,2-Amino-2H-perfluoropropane,1619-92-7,,other,3,mid-chain alcohols & fluorotelomers (C3),-2.963744782136654,-0.6051661991956923
+DTXSID30395037,tris(Trifluoroethoxy)methane,58244-27-2,,other,1,mid-chain ether-containing PFAS (C1),-0.5471359343971739,0.8839315856042357
+DTXSID9041578,Trifluoroacetic acid,76-05-1,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-3.9644254259552456,2.04380021425738
+DTXSID80108992,Perfluorooctanesulfonate,45298-90-6,,sulfonate,2,mid-chain sulfonates & sulfonamides (C2),2.914126098750145,2.86165156790989
+DTXSID60238701,Perfluoropinacol,918-21-8,,other,3,mid-chain alcohols & fluorotelomers (C3),-0.5366219574413915,1.3017857689987533
+DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,,other,0,long-chain unsubstituted PFAS (C0),0.000643788971829149,-2.757957683133965
+DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,,other,1,mid-chain ether-containing PFAS (C1),-0.6493652074504435,3.056595979717699
+DTXSID10379991,3-(Perfluorooctyl)propanol,1651-41-8,,fluorotelomer_alcohol,3,mid-chain alcohols & fluorotelomers (C3),2.3298605595960353,-0.716361121699435
+DTXSID30190948,"Perfluoro-1,4-diiodobutane",375-50-8,,other,1,mid-chain ether-containing PFAS (C1),-1.5889326452057364,-2.55373859499073
+DTXSID80371164,"1H,1H-Perfluoro-2,5-dimethyl-3,6-dioxanonan-1-ol",14548-74-4,,other,4,mid-chain carboxylates with ether motifs (C4),2.099073527166023,1.5240954605164876
+DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,,carboxylate,0,long-chain unsubstituted PFAS (C0),3.4282129502268623,0.7113492169685489
+DTXSID50369896,"1H,1H,10H,10H-Perfluorodecane-1,10-diol",754-96-1,,other,0,long-chain unsubstituted PFAS (C0),2.0037553768153558,1.275092360946711
+DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,,other,1,mid-chain ether-containing PFAS (C1),-2.926515125957326,0.987304798111364
+DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,,other,0,long-chain unsubstituted PFAS (C0),1.7888850945396004,-1.5891135900252462
+DTXSID50381073,"Perfluoro-3,6-dioxadecanoic acid",137780-69-9,,ether_carboxylate,4,mid-chain carboxylates with ether motifs (C4),1.7844384044958108,3.1545649218153455
+DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,,other,4,mid-chain carboxylates with ether motifs (C4),1.352916063281079,4.6761226172111865
+DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,,other,1,mid-chain ether-containing PFAS (C1),-0.6437909763774373,0.4246956604156047
+DTXSID50226894,9H-Perfluorononanoic acid,76-21-1,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),1.8140529171321087,0.9461099995441639
+DTXSID40108559,Ammonium perfluoro-2-methyl-3-oxahexanoate,62037-80-3,,ether_carboxylate,4,mid-chain carboxylates with ether motifs (C4),-0.24559721621553676,3.556001193920184
+DTXSID90558000,6:2 Fluorotelomer phosphate monoester,57678-01-0,,phosphate,0,long-chain unsubstituted PFAS (C0),4.027190277796275,3.7476047205980136
+DTXSID30340244,"1H,1H,7H-Perfluoroheptyl 4-methylbenzenesulfonate",424-16-8,,other,5,long-chain ether-containing PFAS (C5),1.9438704900106902,1.6418841683250396
+DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,,other,0,long-chain unsubstituted PFAS (C0),1.03646196377733,-1.4922804283293898
+DTXSID40187142,Pentadecafluorooctanoyl chloride,335-64-8,,other,0,long-chain unsubstituted PFAS (C0),0.9806135090691932,-1.4698079407907199
+DTXSID70379917,3-(Perfluorohexyl)propanoic acid,27854-30-4,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),0.9878833464229264,1.096875441215803
+DTXSID3032620,Hexaflumuron,86479-06-3,,other,5,long-chain ether-containing PFAS (C5),0.6478467171056312,3.532820445664435
+DTXSID30396867,"1H,1H,8H,8H-Perfluorooctane-1,8-diol",90177-96-1,,other,0,long-chain unsubstituted PFAS (C0),0.3895703803454038,1.5066808793572812
+DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,,ether_carboxylate,4,mid-chain carboxylates with ether motifs (C4),1.319576529380385,4.260508670421259
+DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,,other,0,long-chain unsubstituted PFAS (C0),0.16848953263260813,-1.3455891186525046
+DTXSID00223797,Dichloromethyl((perfluorohexyl)ethyl)silane,73609-36-6,,other,0,long-chain unsubstituted PFAS (C0),1.1179503878796455,-2.74473503765335
+DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),1.0023634757877593,1.0692169585380422
+DTXSID50379814,Perfluoro-2-ethoxyethanesulfonic acid,113507-82-7,,ether_sulfonate,2,mid-chain sulfonates & sulfonamides (C2),-0.42894148430687234,3.6733867118299717
+DTXSID90880156,"1-Iodo-1H,1H,2H,2H-perfluorononane",2043-52-9,,other,0,long-chain unsubstituted PFAS (C0),1.2335836526148258,-2.7887707682988903
+DTXSID80380256,"4,4-bis(Trifluoromethyl)-4-fluoropropanoic acid",243139-62-0,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-1.6214294904581281,1.516282800904084
+DTXSID9038840,(Perfluorohexyl)ethyl acrylate,17527-29-6,,other,1,mid-chain ether-containing PFAS (C1),1.0344505347288944,0.11226395547987551
+DTXSID5063235,(Perfluoroheptyl)methyl methacrylate,3934-23-4,,other,0,long-chain unsubstituted PFAS (C0),1.746159137560833,-0.046951969216767545
+DTXSID9059969,"1H-Perfluoro-1,1-propanediol",422-63-9,,other,3,mid-chain alcohols & fluorotelomers (C3),-2.90558775770015,1.8005561943684751
+DTXSID40880025,Sodium perfluorooctanoate,335-95-5,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),0.45344440037441375,0.9964788117015024
+DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,,other,1,mid-chain ether-containing PFAS (C1),-0.9226934857021606,0.5067365494373183
+DTXSID8059928,Perfluorobutanedioic acid,377-38-8,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-2.6970027616576564,4.657709358323079
+DTXSID10379254,"1H,1H-Heptafluorobutyl epoxide",1765-92-0,,other,1,mid-chain ether-containing PFAS (C1),-2.0086837827379664,-1.037658302317004
+DTXSID20880144,Ethyl pentafluoropropionyl acetate,663-35-4,,other,1,mid-chain ether-containing PFAS (C1),-2.114525187040979,1.8701588256202966
+DTXSID30622698,2H-Perfluoroisopropyl 2-fluoroacrylate,74359-06-1,,other,1,mid-chain ether-containing PFAS (C1),-2.281742009697793,0.6626937122452475
+DTXSID00880026,Potassium perfluorooctanoate,2395-00-8,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),0.45344440037441375,0.9964788117015024
+DTXSID2047565,"1H,1H,2H,2H-Perfluorooctyl iodide",2043-57-4,,other,0,long-chain unsubstituted PFAS (C0),0.4285418679042153,-2.6752572949492164
+DTXSID8059926,Perfluoropentanedioic acid,376-73-8,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-1.7805257299287955,4.404418426811183
+DTXSID20440585,1-(Perfluorohexyl)octane,133331-77-8,,other,0,long-chain unsubstituted PFAS (C0),2.072476538094544,-2.6844787500755545
+DTXSID20335129,"1,6-Dibromododecafluorohexane",918-22-9,,other,0,long-chain unsubstituted PFAS (C0),-0.013924841361337368,-2.7489052601665165
+DTXSID10379835,"1H,1H-Perfluoroheptylamine",423-49-4,,other,3,mid-chain alcohols & fluorotelomers (C3),0.04531299899298686,-0.9065287260781628
+DTXSID8062101,2-(Perfluorooctyl)ethyl methacrylate,1996-88-9,,other,0,long-chain unsubstituted PFAS (C0),2.913143708958134,-0.2119944865841376
+DTXSID00379884,"3-(Perfluoro-3-methylbutyl)-1,2-epoxypropane",54009-81-3,,other,5,long-chain ether-containing PFAS (C5),-0.4841685285563948,-1.3154236861783615
+DTXSID50379930,"1H,1H-Perfluorononylamine",355-47-5,,other,3,mid-chain alcohols & fluorotelomers (C3),1.642701675168136,-1.119436522242774
+DTXSID20379947,2-(Perfluorohexyl)ethanethiol,34451-26-8,,other,0,long-chain unsubstituted PFAS (C0),0.5651609832694926,-1.2118829815311014
+DTXSID0059871,Perfluoropropanamide,354-76-7,,other,3,mid-chain alcohols & fluorotelomers (C3),-3.288568683527664,0.6919474697771091
+DTXSID40379666,N-Methyl-N-trimethylsilylheptafluorobutyramide,53296-64-3,,other,1,mid-chain ether-containing PFAS (C1),-1.4099338897630813,-0.6242850163804546
+DTXSID70537191,Methyl 3H-perfluoroisopropyl ether,568550-25-4,,other,1,mid-chain ether-containing PFAS (C1),-2.702865441700844,-0.969841803839585
+DTXSID40235137,Dimethoxymethyl((perfluorohexyl)ethyl)silane,85857-17-6,,other,0,long-chain unsubstituted PFAS (C0),1.6461632627242935,-0.6137783873651516
+DTXSID50184723,"1H,1H-Perfluorooctylamine",307-29-9,,other,3,mid-chain alcohols & fluorotelomers (C3),0.8444956022054102,-1.0135256684118046
+DTXSID8031861,Perfluorododecanoic acid,307-55-1,PFDoA,carboxylate,0,long-chain unsubstituted PFAS (C0),4.387957796381299,0.5068216186539387
+DTXSID2029905,Fluorotelomer alcohol 10:2,865-86-1,10:2 FTOH,fluorotelomer_alcohol,3,mid-chain alcohols & fluorotelomers (C3),3.6146703092641888,-0.9382991251788376
+DTXSID1022134,2H-Perfluoro-2-propanol,920-66-1,,other,3,mid-chain alcohols & fluorotelomers (C3),-2.8907984755430207,-0.11629772916695882
+DTXSID9037743,2-(Perfluorodecyl)ethyl acrylate,17741-60-5,,other,0,long-chain unsubstituted PFAS (C0),4.320001495398546,-0.42602936095758703
+DTXSID0027141,Perfluorotributylamine,311-89-7,,other,0,long-chain unsubstituted PFAS (C0),4.987344715313967,-2.8057890853016563
+DTXSID0060147,Perfluorooctyl iodide,507-63-1,,other,0,long-chain unsubstituted PFAS (C0),1.4940991950221352,-2.979030205073718
+DTXSID1070800,Perfluorohexadecanoic acid,67905-19-5,,carboxylate,0,long-chain unsubstituted PFAS (C0),7.587335717308867,0.07258928462310574
+DTXSID1066071,Perfluorooctadecanoic acid,16517-11-6,,carboxylate,0,long-chain unsubstituted PFAS (C0),9.183653835677243,-0.14022785610158345
+DTXSID6062123,1-(Perfluorooctyl)-2-iodoethane,2043-53-0,,other,0,long-chain unsubstituted PFAS (C0),2.03657472380107,-2.900003455792953
+DTXSID1062124,10:2 Fluorotelomer iodide,2043-54-1,,other,0,long-chain unsubstituted PFAS (C0),3.63845543912483,-3.117907259069856
+DTXSID90218051,Bis(2-(perfluorooctyl)ethyl) hydrogen phosphate,678-41-1,,phosphate,0,long-chain unsubstituted PFAS (C0),12.963991169176413,2.203380235213256
+DTXSID4073120,Perfluorobutyl methyl ether,163702-07-6,,other,1,mid-chain ether-containing PFAS (C1),-1.5826918754017192,-1.205690049660106
+DTXSID5059874,Perfluoromethylcyclohexane,355-02-2,,other,5,long-chain ether-containing PFAS (C5),-0.44086377714059055,-2.9194687544910316
+DTXSID6062204,10:2 Fluorotelomer methacrylate,2144-54-9,,other,0,long-chain unsubstituted PFAS (C0),4.546301326651966,-0.46892708487536483
+DTXSID8059924,Methyl perfluorooctanoate,376-27-2,,other,1,mid-chain ether-containing PFAS (C1),1.0410622554744031,-0.1889041114435238
+DTXSID4074932,Perfluoro-2-methyl-3-pentanone,756-13-8,,other,0,long-chain unsubstituted PFAS (C0),-0.8159690441335427,-1.2809302526311654
+DTXSID60871632,Perfluoro-2-butyltetrahydrofuran,335-36-4,,other,5,long-chain ether-containing PFAS (C5),0.7390749383466808,-1.7990597643162984
+DTXSID2074376,(Perfluorooctyl)ethyltrichlorosilane,78560-44-8,,other,0,long-chain unsubstituted PFAS (C0),2.745270998868396,-3.019497148596273
+DTXSID30869884,"2H,3H-Perfluoropentane",138495-42-8,,other,1,mid-chain ether-containing PFAS (C1),-1.5510272147688056,-2.517870609093252
+DTXSID7072884,"1H,1H,2H,2H-Perfluorodecyltrimethoxysilane",83048-65-1,,other,0,long-chain unsubstituted PFAS (C0),3.537991849447832,0.17649123939576605
+DTXSID50561590,"Bis(3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluorooctyl) hydrogen phosphate",57677-95-9,,phosphate,0,long-chain unsubstituted PFAS (C0),9.766381879101992,2.6323454842002265
+DTXSID3044596,"Perfluoro(4-methyl-3,6-dioxaoct-7-ene)sulfonyl fluoride",16090-14-5,,other,2,mid-chain sulfonates & sulfonamides (C2),1.3081366491548905,2.626390584604454
+DTXSID10861881,Perfluorobutanoic anhydride,336-59-4,,other,1,mid-chain ether-containing PFAS (C1),0.4784511685326169,1.1512080698186067
+DTXSID2044630,Hexafluoropropene oxide trimer,2641-34-1,,other,1,mid-chain ether-containing PFAS (C1),2.2247412387780474,0.5468787449259651
+DTXSID60862823,Perfluoro(2-methyl-3-oxahexanoyl) fluoride,2062-98-8,,other,1,mid-chain ether-containing PFAS (C1),-0.43081854573505424,-0.05841171838481361
+DTXSID5059793,7:1 Fluorotelomer alcohol,307-30-2,7:1 FTOH,fluorotelomer_alcohol,0,long-chain unsubstituted PFAS (C0),0.9174419087990441,-0.5246571983830709
+DTXSID8059974,Perfluorodecyl iodide,423-62-1,,other,0,long-chain unsubstituted PFAS (C0),3.077523488626605,-3.1764069356501192
+DTXSID7068556,N-(3-(Dimethylamino)propyl) perfluorohexane sulfonamide,50598-28-2,,sulfonamide,2,mid-chain sulfonates & sulfonamides (C2),2.4948839339451614,2.8493339793001886
+DTXSID90870315,3-Ethoxyperfluoro(2-methylhexane),297730-93-9,,other,1,mid-chain ether-containing PFAS (C1),0.8913057033719943,-1.5468434170515135
+DTXSID1061073,Heptafluoropropyl iodide,754-34-7,,other,1,mid-chain ether-containing PFAS (C1),-2.428574052312644,-2.525502131105913
+DTXSID3059923,"1H,1H,9H-Hexadecafluoro-1-nonanol",376-18-1,,other,0,long-chain unsubstituted PFAS (C0),1.5530744905421772,-0.5320005138644863
+DTXSID4059966,2:1 Fluorotelomer alcohol,422-05-9,2:1 FTOH,fluorotelomer_alcohol,3,mid-chain alcohols & fluorotelomers (C3),-3.107767014754008,0.042910168365298124
+DTXSID9059915,Heptafluorobutyryl Chloride,375-16-6,,other,1,mid-chain ether-containing PFAS (C1),-2.319889674720553,-0.9066048180380692
+DTXSID20880189,"Perfluoro-1,2-dimethylcyclobutane",2994-71-0,,other,5,long-chain ether-containing PFAS (C5),-1.1193229761242423,-2.800832561091574
+DTXSID5062849,Ethyl perfluorooctanoate,3108-24-5,,other,1,mid-chain ether-containing PFAS (C1),1.3632027751007134,-0.19226824086479855
+DTXSID8061979,"1H,1H,2H,2H-Perfluorohexyl methacrylate",1799-84-4,,other,1,mid-chain ether-containing PFAS (C1),-0.4054689466490437,0.3651269221759082
+DTXSID9065443,Perfluorooctane sulfonamido amine,13417-01-1,,sulfonamide,2,mid-chain sulfonates & sulfonamides (C2),4.115436180798459,2.610663860051216
+DTXSID20188995,1H-Perfluorohexane,355-37-3,,other,0,long-chain unsubstituted PFAS (C0),-0.34733604675439855,-2.7006996318961507
+DTXSID70184725,Perflubrodec,307-43-7,,other,0,long-chain unsubstituted PFAS (C0),3.070239173460022,-3.1718807241663947
+DTXSID8059978,"1H,1H-Perfluorobutyl acrylate",424-64-6,,other,1,mid-chain ether-containing PFAS (C1),-1.8627022307692243,0.6569192403222661
+DTXSID90861920,Trifluoroacetic anhydride,407-25-0,,other,1,mid-chain ether-containing PFAS (C1),-2.943402330691743,1.8691761390374368
+DTXSID0059798,"1H,1H,11H-Eicosafluoro-1-undecanol",307-70-0,,other,0,long-chain unsubstituted PFAS (C0),3.1525937781712123,-0.7472779576712912
+DTXSID5060936,1-Iodoperfluoropentane,638-79-9,,other,0,long-chain unsubstituted PFAS (C0),-0.8718090345249248,-2.6932286455593673
+DTXSID5060982,Heptafluoro-2-iodopropane,677-69-0,,other,1,mid-chain ether-containing PFAS (C1),-2.544903070417775,-2.5420287804337534
+DTXSID60874027,2-(Perfluorooctyl)ethyl dihydrogen phosphate,57678-03-2,,phosphate,0,long-chain unsubstituted PFAS (C0),5.63522313369313,3.5228585597542765
+DTXSID9059882,Ethyl perfluorobutanoate,356-27-4,,other,1,mid-chain ether-containing PFAS (C1),-1.9462930942659078,0.37169638758319523
+DTXSID4074855,Perfluorobis(isopropyl) ketone,813-44-5,,other,0,long-chain unsubstituted PFAS (C0),-0.12025468085100872,-1.4225289524367204
+DTXSID30182964,(Perfluorocyclohexyl)methanol,28788-68-3,,other,3,mid-chain alcohols & fluorotelomers (C3),-0.9345831936073423,-0.4335801192177942
+DTXSID4066389,2-Vinyl(1-bromoperfluoroethane),18599-22-9,,other,1,mid-chain ether-containing PFAS (C1),-3.5031645396970243,-1.5713420382287067
+DTXSID50880192,"2H-Perfluoro-5-methyl-3,6-dioxanonane",3330-14-1,,other,1,mid-chain ether-containing PFAS (C1),1.6154123652055945,-0.7388512780308015
+DTXSID8074786,"(1H,1H-Perfluoroethyl)(2H-perfluoroethyl)ether",406-78-0,,other,1,mid-chain ether-containing PFAS (C1),-2.273455355531565,-1.07336914112698
+DTXSID3059977,Diethyl perfluoroglutarate,424-40-8,,other,1,mid-chain ether-containing PFAS (C1),-1.0141086021879395,2.7376483621064835
+DTXSID40188992,Perfluoroisohexane,355-04-4,,other,0,long-chain unsubstituted PFAS (C0),-0.2874201501441676,-2.8309990586109546
+DTXSID40144396,"1H,1H,2H,2H-Perfluorodecyltriethoxysilane",101947-16-4,,other,0,long-chain unsubstituted PFAS (C0),4.542960687995658,0.12880694643851787
+DTXSID70165670,7H-Perfluoroheptanoic acid,1546-95-8,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),0.18584511322753397,1.198323178938281
+DTXSID20170895,"1,6-Divinylperfluorohexane",1800-91-5,,other,0,long-chain unsubstituted PFAS (C0),0.09603438651801517,-2.1177434935055124
+DTXSID2059930,Methyl pentafluoropropionate,378-75-6,,other,1,mid-chain ether-containing PFAS (C1),-3.1360696312645997,0.5696308557306953
+DTXSID2059980,Ethyl perfluoropropionate,426-65-3,,other,1,mid-chain ether-containing PFAS (C1),-2.8062528118604355,0.5515691577355746
+DTXSID20870500,"Perfluoro-1,2-dimethylcyclohexane",306-98-9,,other,5,long-chain ether-containing PFAS (C5),0.2375954218430612,-3.03810494789049
+DTXSID60184471,(Perfluorodecyl)ethylene,30389-25-4,,other,0,long-chain unsubstituted PFAS (C0),3.1616802985643258,-2.902132064938096
+DTXSID60880143,"1,2-Dibromohexafluoropropane",661-95-0,,other,1,mid-chain ether-containing PFAS (C1),-2.514618510732818,-2.459103277279505
+DTXSID80187141,Perfluorohexylbromide,335-56-8,,other,0,long-chain unsubstituted PFAS (C0),-0.09250798670018703,-2.781688834724815
+DTXSID80235136,[2-(Perfluorohexyl)ethyl]trimethoxysilane,85857-16-5,,other,0,long-chain unsubstituted PFAS (C0),1.9174396025945344,0.41516135864473835
+DTXSID9059884,"1H,1H-Perfluoropropyl acrylate",356-86-5,,other,1,mid-chain ether-containing PFAS (C1),-2.7502702112419644,0.873532020724401
+DTXSID40880242,"Perfluoro-2,5,8-trimethyl-3,6,9-trioxadodecanoyl fluoride",27639-98-1,,other,0,long-chain unsubstituted PFAS (C0),4.860169998275788,1.178958799043856
+DTXSID5075236,"1H,1H,5H-Perfluoropentyl acrylate",376-84-1,,other,1,mid-chain ether-containing PFAS (C1),-1.164320538236009,0.571301117111667
+DTXSID6068985,Fluorotelomer alcohol 2:2,54949-74-5,2:2 FTOH,fluorotelomer_alcohol,3,mid-chain alcohols & fluorotelomers (C3),-2.8666782389080048,0.0154243787307791
+DTXSID9066388,"1,4-Dibromo-1,1,2,2-tetrafluorobutane",18599-20-7,,other,1,mid-chain ether-containing PFAS (C1),-2.792101414118752,-2.104066110562104
+DTXSID10880178,Hexafluoroisopropyl acrylate,2160-89-6,,other,1,mid-chain ether-containing PFAS (C1),-2.574315942518286,0.7599398403043698
+DTXSID40379808,"Perfluoro-3,7-dimethyloctanoic acid",172155-07-6,,carboxylate,0,long-chain unsubstituted PFAS (C0),2.5495432839355203,0.6986227343369834
+DTXSID50184728,Perfluorodecanedioic acid,307-78-8,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),2.4367929847952725,3.591507931572538
+DTXSID60334479,Perfluorononane,375-96-2,,other,0,long-chain unsubstituted PFAS (C0),2.1859306722357728,-3.090390563423149
+DTXSID70177132,"1H,1H,7H-Perfluoroheptyl methacrylate",2261-99-6,,other,1,mid-chain ether-containing PFAS (C1),0.7605194521299051,0.1887756666698045
+DTXSID10880193,"2H-Perfluoro(5,8-dimethyl-3,6,9-trioxadodecane)",3330-16-3,,other,0,long-chain unsubstituted PFAS (C0),4.222320817088295,-0.07065114551465952
+DTXSID3068465,"1H,1H-Perfluoropropyl methacrylate",45115-53-5,,other,1,mid-chain ether-containing PFAS (C1),-2.489027263833909,0.782436497047775
+DTXSID5059870,(Perfluoroethyl)methyl iodide,354-69-8,,other,1,mid-chain ether-containing PFAS (C1),-3.095459812936565,-2.2399590377301486
+DTXSID70880210,"Perfluoro-3,6-dimethyl-1,4-dioxan-2-one",7309-84-4,,other,1,mid-chain ether-containing PFAS (C1),-1.264446324709363,0.9038997576187436
+DTXSID80184039,(6H-Perfluorohexyl)methyl acrylate,2993-85-3,,other,1,mid-chain ether-containing PFAS (C1),0.5288267880678074,0.24001127325455474
+DTXSID00369821,Perfluorooctanedioic acid,678-45-5,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),0.7863721432976686,3.871317713435913
+DTXSID00382070,5:1 Fluorotelomer alcohol,423-46-1,5:1 FTOH,fluorotelomer_alcohol,3,mid-chain alcohols & fluorotelomers (C3),-0.6823880930003493,-0.30903418096177965
+DTXSID10171538,"1H,1H,9H-perfluorononyl methacrylate",1841-46-9,,other,0,long-chain unsubstituted PFAS (C0),2.4149211580682786,-0.09418774082870042
+DTXSID40379782,(Perfluorocyclohexyl)methyl prop-2-enoate,40677-94-9,,other,1,mid-chain ether-containing PFAS (C1),-0.3430834512122438,0.10510540788640114
+DTXSID80445177,3-(Perfluorobutyl)propanoic acid,80705-13-1,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-0.6637611834743963,1.3751547446740486
+DTXSID8068250,2:2 Fluorotelomer iodide,40723-80-6,,other,1,mid-chain ether-containing PFAS (C1),-2.8428931090473637,-2.1641837551602396
+DTXSID90872298,Perfluorodecane,307-45-9,,other,0,long-chain unsubstituted PFAS (C0),2.975250319926248,-3.186418011879803
+DTXSID00870523,"1H,1H,3H-Perfluorobutanol",382-31-0,,other,3,mid-chain alcohols & fluorotelomers (C3),-2.6055527304857184,0.038046752352803054
+DTXSID10190840,"1H,1H-Heptafluorobutylamine",374-99-2,,other,3,mid-chain alcohols & fluorotelomers (C3),-2.3654179690152035,-0.5708757042911655
+DTXSID30184726,Perfluorododecane,307-59-5,,other,0,long-chain unsubstituted PFAS (C0),4.556623900006352,-3.3815139566005925
+DTXSID30379857,(Perfluoro-n-hexyl)ethane,80793-17-5,,other,0,long-chain unsubstituted PFAS (C0),0.11324331627166459,-2.6455032210305682
+DTXSID40190398,Perfluorobutanesulfonic anhydride,36913-91-4,,other,2,mid-chain sulfonates & sulfonamides (C2),3.294018834583752,3.8633620761510525
+DTXSID8074659,Decafluorocyclohexene,355-75-9,,other,5,long-chain ether-containing PFAS (C5),-1.8598666054152388,-2.3384122159831993
+DTXSID90870512,"2,3-Dichlorooctafluorobutane",355-20-4,,other,1,mid-chain ether-containing PFAS (C1),-1.8928716108765298,-2.542500487506426
+DTXSID00226440,Perfluorohex-1-ene,755-25-9,,other,1,mid-chain ether-containing PFAS (C1),-0.9116347613300329,-2.3520520641747398
+DTXSID10379931,1-Bromoperfluorononane,558-96-3,,other,0,long-chain unsubstituted PFAS (C0),2.278185241070392,-3.0728122279022583
+DTXSID40883576,Hexafluoro-2-methyl-2-propanol,1515-14-6,,other,3,mid-chain alcohols & fluorotelomers (C3),-2.7750679250026056,-0.034241237368777294
+DTXSID50191038,5H-Octafluoropentanoic acid,376-72-7,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-1.4732677864586472,1.4889316313331036
+DTXSID60184456,Ethyl perfluorononanoate,30377-52-7,,other,0,long-chain unsubstituted PFAS (C0),2.175765037781972,-0.3155859375038965
+DTXSID60190951,1-H-Perfluorodecane,375-97-3,,other,0,long-chain unsubstituted PFAS (C0),2.8154111134058093,-3.0908915213377304
+DTXSID90180087,(Perfluoroheptyl)ethene,25431-45-2,,other,0,long-chain unsubstituted PFAS (C0),0.7165464620235965,-2.5194163925529036
+DTXSID00188993,Methyl heptafluoropropylketone,355-17-9,,other,1,mid-chain ether-containing PFAS (C1),-2.357482346204436,-0.8504540238512994
+DTXSID00188998,Perfluorohept-1-ene,355-63-5,,other,0,long-chain unsubstituted PFAS (C0),-0.08233621564348523,-2.5000866210585513
+DTXSID00195026,"1H,1H-Perfluoropropylamine",422-03-7,,other,3,mid-chain alcohols & fluorotelomers (C3),-3.1807133213476413,-0.44595830166343525
+DTXSID10335698,Methyl perfluoropentanoate,13038-26-1,,other,1,mid-chain ether-containing PFAS (C1),-1.4245787163099808,0.21661941949778118
+DTXSID10379774,Perfluorononanedioic acid,23453-64-7,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),1.6149628088975843,3.7272133395197735
+DTXSID30880135,1-Perfluoropropylethanol,375-14-4,,other,3,mid-chain alcohols & fluorotelomers (C3),-2.140118914434261,-0.040824290898322096
+DTXSID50188165,8:3 Fluorotelomer carboxylic acid,34598-33-9,8:3 FTCA,fluorotelomer_alcohol,4,mid-chain carboxylates with ether motifs (C4),2.6169576596948834,0.8455271251448333
+DTXSID5073292,Nonafluoro-tert-butanol,2378-02-1,,other,3,mid-chain alcohols & fluorotelomers (C3),-1.8992582084952208,-0.35498790918165174
+DTXSID5075230,"1H,6H-Perfluorohexane",336-07-2,,other,0,long-chain unsubstituted PFAS (C0),-0.5235809614697607,-2.5869268545091884
+DTXSID50880415,"3-(Perfluorooctyl)-1,2-propenoxide",38565-53-6,,other,5,long-chain ether-containing PFAS (C5),2.0584715538134697,-1.6518781070210589
+DTXSID60379941,"1H,8H-Perfluorooctane",307-99-3,,other,0,long-chain unsubstituted PFAS (C0),1.0659954727078058,-2.791145942652423
+DTXSID70869964,3-(Perfluoroethyl)propanol,148043-73-6,,fluorotelomer_alcohol,3,mid-chain alcohols & fluorotelomers (C3),-2.5730972645314942,0.045583944188462774
+DTXSID80194350,Ethyl perfluoroheptanoate,41430-70-0,,other,1,mid-chain ether-containing PFAS (C1),0.5466907245100152,-0.06423762143292686
+DTXSID80336475,8:1 Fluorotelomer alcohol,423-56-3,8:1 FTOH,fluorotelomer_alcohol,0,long-chain unsubstituted PFAS (C0),1.7156479817617696,-0.6305680522140406
+DTXSID00369826,9:1 Fluorotelomer alcohol,307-37-9,9:1 FTOH,fluorotelomer_alcohol,0,long-chain unsubstituted PFAS (C0),2.5131704835497057,-0.7357186440931399
+DTXSID00578936,Methyl perfluoropentyl ketone,2708-07-8,,other,1,mid-chain ether-containing PFAS (C1),-0.684307410922605,-1.1567021506846
+DTXSID10225601,2-(Perfluorooctyl)ethyldimethylchlorosilane,74612-30-9,,other,0,long-chain unsubstituted PFAS (C0),2.725835481578683,-2.9407525830502723
+DTXSID10379779,Perfluoro-15-crown-5-ether,97571-69-2,,other,0,long-chain unsubstituted PFAS (C0),2.670738614862703,1.774881009460695
+DTXSID20880129,"1H,1H-Perfluoro-1-pentanol",355-28-2,,other,3,mid-chain alcohols & fluorotelomers (C3),-1.4853791641865939,-0.19780149346771736
+DTXSID30235040,Perfluoro(2-bromoethyl vinyl ether),85737-06-0,,other,1,mid-chain ether-containing PFAS (C1),-2.2950998552112236,-0.7255121131559007
+DTXSID50238598,"2,4,6-Tris(heptafluoropropyl)-1,3,5-triazine",915-76-4,,other,3,mid-chain alcohols & fluorotelomers (C3),3.3089138931749296,-0.385890953401746
+DTXSID50335975,"1,8-Diiodoperfluorooctane",335-70-6,,other,0,long-chain unsubstituted PFAS (C0),1.5902202231493954,-2.9621767712772
+DTXSID50880213,Methyl perfluoro(2-propoxypropanoate),13140-34-6,,other,1,mid-chain ether-containing PFAS (C1),-0.3640247072117265,1.0371960531118272
+DTXSID60188999,"1H,1H,6H,6H-Perfluoro-1,6-hexanediol",355-74-8,,other,3,mid-chain alcohols & fluorotelomers (C3),-1.2410203243194717,1.7565156846127414
+DTXSID60197405,(Perfluorohexyl)methyl methacrylate,48076-44-4,,other,1,mid-chain ether-containing PFAS (C1),0.918121516623763,0.09573730615203509
+DTXSID60379284,"2-(Perfluoropropoxy)-1H,1H-perfluoropropanol",26537-88-2,,other,3,mid-chain alcohols & fluorotelomers (C3),-0.5298956308121232,0.880431054628891
+DTXSID80157187,Hexafluoroisopropyl methyl ether,13171-18-1,,other,1,mid-chain ether-containing PFAS (C1),-2.8191944598059755,-0.9863684531674256
+DTXSID80188996,Perfluorohexylchloride,355-41-9,,other,0,long-chain unsubstituted PFAS (C0),-0.12086413626386926,-2.7640693431385466
+DTXSID80380039,"Perfluoro-1,3,5-trimethylcyclohexane",374-76-5,,other,5,long-chain ether-containing PFAS (C5),0.9160546208267131,-3.1567411412899475
+DTXSID80871634,1H-Perfluoroheptane,375-83-7,,other,0,long-chain unsubstituted PFAS (C0),0.44159298883619746,-2.7962926449517362
+DTXSID80880145,"1,4-Divinylperfluorobutane",678-65-9,,other,1,mid-chain ether-containing PFAS (C1),-1.6152308622996274,-1.762343017921998
+DTXSID90880979,(Perfluoro-n-octyl)ethane,77117-48-7,,other,0,long-chain unsubstituted PFAS (C0),1.7212761721685204,-2.8702493818743045
+DTXSID00379829,7H-Perfluoroheptanoyl chloride,41405-35-0,,other,0,long-chain unsubstituted PFAS (C0),-0.0018962005845668702,-1.238332872281574
+DTXSID00380056,10:1 Fluorotelomer alcohol,307-46-0,10:1 FTOH,fluorotelomer_alcohol,0,long-chain unsubstituted PFAS (C0),3.3101958426650704,-0.8403163181890606
+DTXSID20382072,(Perfluorododecyl)ethylene,67103-05-3,,other,0,long-chain unsubstituted PFAS (C0),4.777300669288054,-3.1390884560114762
+DTXSID20382158,"1H,1H,5H-Perfluoropentyl-1,1,2,2-tetrafluoroethylether",16627-71-7,,other,1,mid-chain ether-containing PFAS (C1),-0.03311012074054894,-1.3017659165430469
+DTXSID30175730,"4H,4H-Perfluoro-6,6-dimethylheptane-3,5-dione",2145-68-8,,other,1,mid-chain ether-containing PFAS (C1),-1.861880844786551,0.5138261345837986
+DTXSID30338641,1-Bromoperfluorobutane,375-48-4,,other,1,mid-chain ether-containing PFAS (C1),-1.6615772856340978,-2.600277605137693
+DTXSID40382352,"1H,1H,2H,2H-Perfluorododecyltrichlorosilane",102488-49-3,,other,0,long-chain unsubstituted PFAS (C0),4.3471517141921545,-3.237400951873176
+DTXSID50335697,Ethyl perfluoropentanoate,424-36-2,,other,1,mid-chain ether-containing PFAS (C1),-1.1049538053873071,0.21404168202531915
+DTXSID50371479,1-Chloro-6-iodoperfluorohexane,16486-97-8,,other,0,long-chain unsubstituted PFAS (C0),-0.03499667575843631,-2.7358119800639726
+DTXSID60880148,3:2 Fluorotelomer iodide,1513-88-8,,other,1,mid-chain ether-containing PFAS (C1),-2.0111920485200017,-2.3073474446328595
+DTXSID70347030,"5H,5H-Perfluoro-4,6-nonanedione",113116-18-0,,other,0,long-chain unsubstituted PFAS (C0),0.7696711473371654,-0.03356578083106155
+DTXSID70464615,"4-(1H,1H,2H,2H-Perfluorodecylthio)phenol",142623-70-9,,other,5,long-chain ether-containing PFAS (C5),3.6184834983815346,0.3876555416200332
+DTXSID70880159,(E)-Perfluoro(4-methyl-2-pentene),3709-71-5,,other,1,mid-chain ether-containing PFAS (C1),-1.1442927975402948,-2.3851053628304206
+DTXSID70880412,1-(Perfluorohexyl)-2-iodopropane,38550-34-4,,other,0,long-chain unsubstituted PFAS (C0),0.6225924575536231,-2.6804503306492022
+DTXSID80315129,Perfluoro-1-butanesulfonyl chloride,2991-84-6,,other,2,mid-chain sulfonates & sulfonamides (C2),-0.9155441520139211,0.3561022807253706
+DTXSID80880448,"(1R,4R)-3-(Heptafluorobutyryl)-camphor",51800-99-8,,other,5,long-chain ether-containing PFAS (C5),-0.2912051690954914,-0.09905902283607981
+DTXSID90448210,2H-Perfluoro(2-methylpentane),30320-28-6,,other,0,long-chain unsubstituted PFAS (C0),-0.5427368999056527,-2.756903204250382
+DTXSID00344572,N-Methyl-bis-heptafluorobutyramide,73980-71-9,,other,3,mid-chain alcohols & fluorotelomers (C3),0.5891467494165304,0.2441898321504899
+DTXSID00379960,"1H,1H,8H-Perfluoro-1-octanol",10331-08-5,,other,0,long-chain unsubstituted PFAS (C0),0.7514505617055091,-0.4222883502741645
+DTXSID00380753,Trimethylsilyl perfluorobutanesulfonate,68734-62-3,,other,2,mid-chain sulfonates & sulfonamides (C2),-0.061794809214595375,1.5091189066940778
+DTXSID10379719,Perfluoroadipoyl chloride,336-06-1,,other,1,mid-chain ether-containing PFAS (C1),-1.1277349284674516,0.38647133496559927
+DTXSID10880416,((Perfluorodecyl)methyl)oxirane,38565-54-7,,other,5,long-chain ether-containing PFAS (C5),3.665256772810887,-1.8752366568897032
+DTXSID20371481,1-Chloro-8-iodoperfluorooctane,16486-98-9,,other,0,long-chain unsubstituted PFAS (C0),1.55457975841913,-2.9400310682072073
+DTXSID20382618,"2-Iodo-1h,1h,2h,3h,3h-perfluorodecan-1-ol",16083-64-0,,other,0,long-chain unsubstituted PFAS (C0),1.7340434479532831,-0.5446499815814307
+DTXSID20880124,"N,N-Diethyl-2H-perfluoropropanamine",309-88-6,,other,1,mid-chain ether-containing PFAS (C1),-1.969066506085425,-1.425281550089345
+DTXSID20880422,((Perfluoro-9-methyldecyl)methyl)oxirane,47795-34-6,,other,5,long-chain ether-containing PFAS (C5),4.350476565830908,-2.0013919245384293
+DTXSID30235085,"2,4,6-Tris(pentafluoroethyl)-1,3,5-triazine",858-46-8,,other,3,mid-chain alcohols & fluorotelomers (C3),0.8436490316188376,0.023614309790559704
+DTXSID30880418,"Methylperfluoro-2,5,8-trimethyl-3,6,9-trioxadodecanoic acid",39187-47-8,,other,0,long-chain unsubstituted PFAS (C0),4.9630305707194875,2.2372095290886853
+DTXSID40290781,Perfluorobutyrylamidine,375-19-9,,other,3,mid-chain alcohols & fluorotelomers (C3),-2.293078045407399,0.87118798678749
+DTXSID40381269,3-(Perfluorobutyl)-1-propanol,83310-97-8,,fluorotelomer_alcohol,3,mid-chain alcohols & fluorotelomers (C3),-0.9132106523756821,-0.23683351614715903
+DTXSID40457135,3-(Perfluorooctyl)propyl iodide,200112-75-0,,other,0,long-chain unsubstituted PFAS (C0),2.3536456894566764,-2.8959692555904533
+DTXSID40880388,2-(Perfluorobutyl)ethanethiol,34451-25-7,,other,0,long-chain unsubstituted PFAS (C0),-1.0551761537735553,-0.9734521055536968
+DTXSID50379859,6-(Perfluorohexyl)hexanol,161981-35-7,,other,0,long-chain unsubstituted PFAS (C0),1.7033478074329167,-0.39719304908165637
+DTXSID50382141,Fluorotelomer alcohol 3:2,755-40-8,3:2 FTOH,fluorotelomer_alcohol,3,mid-chain alcohols & fluorotelomers (C3),-2.0349771783806427,-0.12773931074184142
+DTXSID50620171,"1H,1H-Perfluorohexylamine",355-34-0,,other,3,mid-chain alcohols & fluorotelomers (C3),-0.755334399593983,-0.797902650990513
+DTXSID60188833,Perfluoro-1-decene,35328-43-9,,other,0,long-chain unsubstituted PFAS (C0),2.36414702709884,-2.889080276335354
+DTXSID60379880,(Perfluoro-3-methylbutyl)-2-hydroxypropyl acrylate,16083-76-4,,other,4,mid-chain carboxylates with ether motifs (C4),0.6200645248291369,2.4461145203149504
+DTXSID70379871,3-(Perfluorohexyl)propanol,80806-68-4,,fluorotelomer_alcohol,3,mid-chain alcohols & fluorotelomers (C3),0.7154269917897975,-0.4844961443972754
+DTXSID70880194,Perfluorooctanedioic diamide,3492-23-7,,other,3,mid-chain alcohols & fluorotelomers (C3),0.3772676883863408,2.842799982821014
+DTXSID70880235,1-(Perfluoroheptyl)-2-iodopropane,25291-12-7,,other,0,long-chain unsubstituted PFAS (C0),1.431052098138176,-2.7977651137582287
+DTXSID80371528,2-Chloro(perfluoro-2-methylpentane),67437-97-2,,other,0,long-chain unsubstituted PFAS (C0),-0.35352217247413126,-2.797122641794228
+DTXSID80382073,(Perfluorooctyl)propyl acetate,150225-00-6,,other,0,long-chain unsubstituted PFAS (C0),2.8375958303164683,-0.3405282533602983
+DTXSID80880403,"1H,1H,3H-Perfluorobutyl 2-methylacrylate",36405-47-7,,other,1,mid-chain ether-containing PFAS (C1),-1.8981858171585433,0.6705169279852868
+DTXSID90379555,Methyl perfluorobutyl ketone,678-18-2,,other,1,mid-chain ether-containing PFAS (C1),-1.5139283368048315,-1.0120805071587886
+DTXSID90446276,(Perfluorooctyl)propanoyl chloride,89373-67-1,,other,0,long-chain unsubstituted PFAS (C0),2.4292163458827822,-1.591128926075022
+DTXSID90659945,Ethyl perfluoropentanyl ketone,383177-55-7,,other,1,mid-chain ether-containing PFAS (C1),-0.3646019049510116,-1.158426659817562
+DTXSID90880555,5-Iodoperfluoro-3-oxapentanesulfonyl fluoride,66137-74-4,,other,2,mid-chain sulfonates & sulfonamides (C2),-0.49475318888516717,1.5564751119017293
+DTXSID00380031,Perfluorotridecane,376-03-4,,other,0,long-chain unsubstituted PFAS (C0),5.348257173211496,-3.4801145993558857
+DTXSID00871631,Perfluoromethyldecalin,51294-16-7,,other,5,long-chain ether-containing PFAS (C5),2.034323783821151,-3.4332404997705455
+DTXSID10880219,11-(Perfluoro-n-octyl)undec-10-en-1-ol,15364-19-9,,other,5,long-chain ether-containing PFAS (C5),4.788719810649936,-0.6308390277079432
+DTXSID20337244,2-Perfluoropropyl-2-propanol,355-22-6,,other,3,mid-chain alcohols & fluorotelomers (C3),-1.95876553111415,-0.03175294647970159
+DTXSID20371305,2-Bromo-2-(Perfluorohexyl)ethene,51249-64-0,,other,0,long-chain unsubstituted PFAS (C0),0.14620171235183496,-2.4601025312247806
+DTXSID20379427,2-Iodoperfluorobutane,375-51-9,,other,1,mid-chain ether-containing PFAS (C1),-1.7706219885726455,-2.621330465949258
+DTXSID20577986,4-(Perfluorobutyl)-2-butanone,140834-64-6,,other,1,mid-chain ether-containing PFAS (C1),-0.8658091476632837,-1.026157550288261
+DTXSID30382048,"3-(Perfluoro-1-propyl)-1,2-propanediol",1992-91-2,,other,3,mid-chain alcohols & fluorotelomers (C3),-1.5867804335517206,1.7980004722781242
+DTXSID30382169,"2,3,3,3-Tetrafluoro-2-(perfluoropentoxy)propan-1-ol",78693-85-3,,other,4,mid-chain carboxylates with ether motifs (C4),1.0699343709872702,0.6648080372075996
+DTXSID30458858,"Cyclohexafluoropropane-1,3-bis(sulfonyl)imide",84246-29-7,,sulfonamide,2,mid-chain sulfonates & sulfonamides (C2),-1.2099868440171355,5.125487452612469
+DTXSID40583342,4-[3-(Perfluorobutyl)-1-propyloxy]benzyl alcohol,892154-51-7,,other,5,long-chain ether-containing PFAS (C5),0.6361738637045872,1.2744457659188468
+DTXSID50379576,Methyl tetrafluoro-2-(trifluoromethyl)propionate,680-05-7,,other,1,mid-chain ether-containing PFAS (C1),-2.3844617438147164,0.3617192534774299
+DTXSID50379879,2-(Perfluoro-3-methylbutyl)ethyl methacrylate,65195-44-0,,other,1,mid-chain ether-containing PFAS (C1),0.31736382100571353,0.19281879117122136
+DTXSID50397558,3-(Perfluoroisopropyl)-(2E)-difluoropropenoic acid,103229-89-6,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-1.434873381942402,1.6520225605137908
+DTXSID50583510,"(1S,4S)-3-(Heptafluorobutyryl)camphor",115224-00-5,,other,5,long-chain ether-containing PFAS (C5),-0.29120516909549127,-0.09905902283607992
+DTXSID60381084,"Perfluoro-3,6,9-trioxaundecane-1,11-dioic acid",55621-18-6,,ether_carboxylate,4,mid-chain carboxylates with ether motifs (C4),1.7497178262333446,7.040759451289819
+DTXSID70334445,"Perfluoro-2,3-dimethylbutane",354-96-1,,other,0,long-chain unsubstituted PFAS (C0),-0.40374916824929874,-2.8475257079387952
+DTXSID70348047,2-(2-Iodoethyl)perfluoropropane,99324-96-6,,other,1,mid-chain ether-containing PFAS (C1),-2.127521066625133,-2.3238740939607
+DTXSID80329968,"3H,3H-Perfluoroheptane-2,4-dione",20583-66-8,,other,1,mid-chain ether-containing PFAS (C1),-0.8971680262944176,0.26664148981393787
+DTXSID80597206,"1H,1H,1H,2H-Perfluoro-2-heptanol",914637-05-1,,other,3,mid-chain alcohols & fluorotelomers (C3),-0.5083563734697474,-0.29196240235698884
+DTXSID80880160,N-(Phenylmethyl)perfluorobutanamide,560-02-1,,other,5,long-chain ether-containing PFAS (C5),-1.2308976984707864,0.42756720945256077
+DTXSID90583413,4-((Perfluorohexyl)ethyl)phenylmethanol,356055-76-0,,other,5,long-chain ether-containing PFAS (C5),1.6949205426026241,-0.19706840301313
+DTXSID90880176,"3,5,6-Trichloroperfluorohexanoic acid",2106-54-9,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-0.5436487653259032,1.340811413839117
+DTXSID00880187,"3,5,7,8-Tetrachloroperfluorooctanoic acid",2923-68-4,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),1.0612900221538801,1.0732647099116566
+DTXSID40377687,"Methyl perfluoro-3,6-dioxaheptanoate",39187-41-2,,other,1,mid-chain ether-containing PFAS (C1),-0.7300545136676626,2.180069272433178
+DTXSID40382115,Methyl 3-chloroperfluoropropanoate,127589-63-3,,other,1,mid-chain ether-containing PFAS (C1),-3.106349770733087,0.6428417804313751
+DTXSID50880495,2H-Hexafluoropropyl allyl ether,59158-81-5,,other,1,mid-chain ether-containing PFAS (C1),-2.3979662319679518,-0.5627640078684257
+DTXSID70379255,"1H,1H-Heptafluorobutyl triflate",6401-01-0,,other,2,mid-chain sulfonates & sulfonamides (C2),-0.42908518427210324,1.4024341146843098
+DTXSID70379811,"Perfluoro(1,3-dipropoxycyclohexane)",400626-83-7,,other,5,long-chain ether-containing PFAS (C5),4.032831871812711,-1.2588263127907515
+DTXSID80389027,N-Methylperfluoroheptanamide,89932-74-1,,other,3,mid-chain alcohols & fluorotelomers (C3),0.21137162671719859,-0.2747225382632699
+DTXSID90371317,"5-Bromo-4,4,5,5-tetrafluoropentanoic acid",234443-22-2,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-2.294679898706137,1.7545889383650477
+DTXSID10379815,Perfluoro-1-ethyl-3-propoxycyclohexane,400626-82-6,,other,5,long-chain ether-containing PFAS (C5),2.890781553402767,-2.138441695186832
+DTXSID10583354,((Perfluorooctyl)ethyl)di(propan-2-yl)silane,356056-15-0,,other,0,long-chain unsubstituted PFAS (C0),3.5289876124278927,-2.9224592905800777
+DTXSID40337443,3-(Perfluoroisopropyl)propanol,29819-73-6,,other,3,mid-chain alcohols & fluorotelomers (C3),-1.8421458670173345,-0.015406894118792626
+DTXSID40381986,2-Allyloxyperfluoroethanesulfonyl fluoride,73606-13-0,,other,2,mid-chain sulfonates & sulfonamides (C2),-2.0987909454714306,2.5072971867980036
+DTXSID40880444,"trans-1,2-Bis(perfluorohexyl)ethylene",51249-67-3,,other,0,long-chain unsubstituted PFAS (C0),4.930108858010669,-3.2267951093343106
+DTXSID60591585,"Methyl 2H,2H-perfluorobutyl ether",376-98-7,,other,1,mid-chain ether-containing PFAS (C1),-2.1839548032459466,-0.9931321036639021
+DTXSID70382047,"1H,1H-Perfluorobutyl perfluorobutanesulfonate",883499-32-9,,other,2,mid-chain sulfonates & sulfonamides (C2),1.9552794669942453,1.0961054824694574
+DTXSID80590878,Perfluorohexanal,754-79-0,,other,1,mid-chain ether-containing PFAS (C1),-0.8758849407437737,-1.1506308259163618
+DTXSID9060990,"N,O-Bis(trifluoroacetyl)hydroxylamine",684-78-6,,other,3,mid-chain alcohols & fluorotelomers (C3),-2.727052579014627,2.621647720604318
+DTXSID00382171,2(Perfluoro-2-propyl)ethanol,90999-87-4,,other,3,mid-chain alcohols & fluorotelomers (C3),-2.1398282684425767,-0.04100488786525372
+DTXSID00620545,"N,N-dimethyl-2H-perfluoroethanamine",1550-50-1,,other,1,mid-chain ether-containing PFAS (C1),-3.3225753762949046,-1.2692165223647707
+DTXSID50881008,(2H-Perfluoroethoxy)methyloxirane,85567-21-1,,other,1,mid-chain ether-containing PFAS (C1),-2.7448147794991,0.25392249720984494
+DTXSID60380219,"(2H-Perfluoroethyl)(1H,1H,3H-perfluoropropyl)ether",16627-68-2,,other,1,mid-chain ether-containing PFAS (C1),-1.6508106261094124,-1.066267479522857
+DTXSID80562292,Perfluorobutanol,3056-01-7,,other,3,mid-chain alcohols & fluorotelomers (C3),-1.6666001722849582,-0.32193461052597067
+DTXSID20371926,Ethyl 5H-octafluoropentanoate,2795-50-8,,other,1,mid-chain ether-containing PFAS (C1),-1.2753395386044821,0.32129792839625004
+DTXSID20396477,"1H,1H,3H-Perfluoropropyl triflate",6401-02-1,,other,2,mid-chain sulfonates & sulfonamides (C2),-1.4206254513199028,1.6411242946990037
+DTXSID40337468,"1,1,2,2-Tetrafluoro-3-iodopropane",679-87-8,,other,1,mid-chain ether-containing PFAS (C1),-3.312718998139236,-2.0805705432309605
+DTXSID20379765,"Methyl 1H,1H-perfluoropropyl ether",378-16-5,,other,1,mid-chain ether-containing PFAS (C1),-3.015655863773308,-0.8499684141912817
+DTXSID30193676,"2,2,2-Trifluoroethyl trifluoroacetate",407-38-5,,other,1,mid-chain ether-containing PFAS (C1),-2.822988563200451,0.44957686911546
+DTXSID40392097,[(Heptafluoropropyl)sulfanyl]acetic acid,204057-69-2,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-1.3590025444939855,2.463960121485843
+DTXSID70292859,2-(4H-Perfluorobutyl)-2-propanol,2673-15-6,,other,3,mid-chain alcohols & fluorotelomers (C3),-1.3050671397516063,-0.059188899260549516
+DTXSID00379546,Methyl 4H-perfluorobutanoate,356-32-1,,other,1,mid-chain ether-containing PFAS (C1),-2.452580494522409,0.5011418236146783
+DTXSID10379355,3-(Perfluoro-2-butyl)propanoic acid,239463-95-7,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-0.7800902015795274,1.3586280953462082
+DTXSID10547335,Methyl 4H-perfluorobutyl ketone,93449-49-1,,other,1,mid-chain ether-containing PFAS (C1),-1.690173251520194,-0.8983077297718255
+DTXSID30379357,3(Perfluoro-2-butyl)propanol,239463-96-8,,other,3,mid-chain alcohols & fluorotelomers (C3),-1.0180617424376157,-0.15009909327057136
+DTXSID50379556,Methyl 5H-perfluoropentanoate,54822-22-9,,other,1,mid-chain ether-containing PFAS (C1),-1.600823631025343,0.3303921968847443
+DTXSID50380985,"1H,1H,2'H-Perfluorodipropyl ether",1000-28-8,,other,1,mid-chain ether-containing PFAS (C1),-0.7797008042154749,-1.316922737154168
+DTXSID60371783,"Difluoromethyl 2,2,3,3-tetrafluoropropyl ether",35042-99-0,,other,1,mid-chain ether-containing PFAS (C1),-2.470207405490582,-0.9367885051839038
+DTXSID20695972,Ethyl 2H-perfluoropropyl ether,380-34-7,,other,1,mid-chain ether-containing PFAS (C1),-2.421588748470526,-0.9259975232482337
+DTXSID30394964,Pentafluoropropylamidine,422-62-8,,other,3,mid-chain alcohols & fluorotelomers (C3),-3.168766472785925,1.0764741618365603
+DTXSID50380243,"2,2,3,3-Tetrafluoropropyl trifluoroacetate",107551-72-4,,other,1,mid-chain ether-containing PFAS (C1),-2.151803707604454,0.3947725521331109
+DTXSID60379769,"3H,3H-Perfluoropropyl triflate",6401-00-9,,other,2,mid-chain sulfonates & sulfonamides (C2),-1.223873401360886,1.504543658755927
+DTXSID10327679,2H-Perfluoroisobutyric acid,564-10-3,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-2.524301264018723,1.6104282967706298
+DTXSID1075222,Perfluorodimethylcyclobutane,28677-00-1,,other,5,long-chain ether-containing PFAS (C5),-0.7960131217703043,-2.8618104952099297
+DTXSID30380842,Difluoromethyl 2H-perfluoropropyl ether,56860-85-6,,other,1,mid-chain ether-containing PFAS (C1),-1.9606649334591004,-1.1932425307752834
+DTXSID60505420,2H-Perfluoropropanoic anhydride,337-83-7,,other,1,mid-chain ether-containing PFAS (C1),-1.5445153053654155,1.6861493437132207
+DTXSID60510796,"2,2,3,3-Tetrafluoropropyl ether",82914-35-0,,other,1,mid-chain ether-containing PFAS (C1),-1.4244739204750079,-0.9923116512880515
+DTXSID70380841,"1H,2H,2H-Perfluorobutane",86884-16-4,,other,1,mid-chain ether-containing PFAS (C1),-2.595463012236678,-2.33512236643923
+DTXSID20379346,"(2H-Perfluoropropyl)(1H,1H-perfluoroethyl)ether",993-95-3,,other,1,mid-chain ether-containing PFAS (C1),-1.5826918754017192,-1.205690049660106
+DTXSID60382617,"3-(2,2,3,3-Tetrafluoropropoxy)prop-1-ene",681-68-5,,other,1,mid-chain ether-containing PFAS (C1),-2.866494433512123,-0.3519256993892721
+DTXSID80569266,"1,2-bis(1,1,2,2-Tetrafluoroethoxy)ethane",358-39-4,,other,1,mid-chain ether-containing PFAS (C1),-1.077211819153849,-0.010586724820353242
+DTXSID90626970,3H-Perfluorobutanoic acid,379-90-8,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-2.4452294289726,1.65010521979702
+DTXSID10193674,Perfluorodiacetamide,407-24-9,,other,3,mid-chain alcohols & fluorotelomers (C3),-2.957985662230655,1.65644944346446
+DTXSID20165701,"3,3-Bis(trifluoromethyl)-3-hydroxypropionic acid",1547-36-0,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-2.0415760057742185,3.3866670166439725
+DTXSID30193671,"Bis(2,2,2-trifluoroethyl)amine",407-01-2,,other,3,mid-chain alcohols & fluorotelomers (C3),-2.6737805895002977,-0.8041601761488804
+DTXSID50371191,"2,2-Bis(trifluoromethyl)propionyl fluoride",1735-87-1,,other,1,mid-chain ether-containing PFAS (C1),-2.4365541812505587,-0.8901309468776898
+DTXSID00369341,"2,2-bis(Trifluoromethyl)-2-hydroxyacetic acid",662-22-6,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-2.3590885440321894,3.3910439995054253
+DTXSID60381968,2(2H-Perfluoro-2-propyl)acetic acid,17327-33-2,,carboxylate,4,mid-chain carboxylates with ether motifs (C4),-2.206788725760752,1.6060513139091768
+DTXSID0073168,"Methyl 3,3,3-trifluoro-2-(trifluoromethyl)propionate",360-54-3,,other,1,mid-chain ether-containing PFAS (C1),-2.647981347673663,0.4449382512604475
+DTXSID90623282,"1,1,2-Trifluoro-1-methoxy-2-(trifluoromethoxy)ethane",996-56-5,,other,1,mid-chain ether-containing PFAS (C1),-2.3556033403796848,0.011883122628113255
+DTXSID90660157,Perfluoro-tert-butyl isobutyrate,914637-43-7,,other,1,mid-chain ether-containing PFAS (C1),-1.0884800444165024,0.12999275165316904
+DTXSID60394033,"Tris(2,2,2-trifluoroethyl) borate",659-18-7,,other,0,long-chain unsubstituted PFAS (C0),-0.5145678255532066,0.6460628081734967
+DTXSID60654260,"1,1-bis(Trifluoromethyl)methoxy-2-ethanol",63693-13-0,,other,3,mid-chain alcohols & fluorotelomers (C3),-2.23492641676055,1.3105909596007241
+DTXSID1073365,"2,2,2-Trifluoroethyl triflate",6226-25-1,,other,2,mid-chain sulfonates & sulfonamides (C2),-2.0186616184496695,1.6066532028275453
+DTXSID60370610,Trifluoroacetyl triflate,68602-57-3,,other,2,mid-chain sulfonates & sulfonamides (C2),-2.1994684609870494,3.1066212451708624
+DTXSID40320072,Trifluoromethyl trifluoromethanesulfonate,3582-05-6,,other,2,mid-chain sulfonates & sulfonamides (C2),-2.064535533939911,1.3319882192989472
+DTXSID40379282,"3H-Perfluoropentane-2,4-dione",77968-17-3,,other,1,mid-chain ether-containing PFAS (C1),-2.388474092256319,0.5766853230116127
+DTXSID50379773,Pentafluoroallyl fluorosulfate,67641-28-5,,other,2,mid-chain sulfonates & sulfonamides (C2),-2.2995913101705843,2.21276362779781
+DTXSID80897718,Perfluoroheptanes (branched and linear),NOCAS_897718,,ether_carboxylate,0,long-chain unsubstituted PFAS (C0),-0.2647804602793407,-0.7053374263546104
+DTXSID00312357,"Bis(2,2,2-trifluoroethyl)sulfite",53749-89-6,,other,2,mid-chain sulfonates & sulfonamides (C2),-1.7049179633284017,1.5469221575557213
+DTXSID60217076,Hexafluoroacetylacetone dihydrate,66922-83-6,,other,1,mid-chain ether-containing PFAS (C1),-2.41338062357284,3.033528365330544
+DTXSID70193675,"2,2,2-Trifluoro-N-(2,2,2-trifluoroethyl)acetamide",407-37-4,,other,3,mid-chain alcohols & fluorotelomers (C3),-2.8375718947393636,0.236850173542483
+DTXSID9075240,"3H,3H-Perfluoro-2-butanone",400-49-7,,other,1,mid-chain ether-containing PFAS (C1),-2.912338183695302,-0.7791230575411096

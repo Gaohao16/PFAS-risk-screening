@@ -1,0 +1,5 @@
+﻿scheme_name,exposure_column,quantile_cut,valid_rows,x_cut,y_cut,spearman_vs_base_exposure,overlooked_high_risk_count,lower_risk_count
+base_median,exposure_potential_score,0.5,200,0.4787391729426051,0.0251956998688948,1.0,16,31
+no_tier_c_median,exposure_potential_score_no_tier_c,0.5,188,0.5343083746568951,0.02195099013257535,0.6963614705311016,15,38
+pca_weight_median,exposure_potential_score_pca_weight,0.5,200,0.5241471227364296,0.0251956998688948,0.9581699966430155,16,33
+base_q75,exposure_potential_score,0.75,200,0.6024056299780018,0.14302758830630197,1.0,1,102

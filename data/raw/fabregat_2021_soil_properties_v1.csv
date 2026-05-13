@@ -1,0 +1,8 @@
+﻿matrix_name,soil_id,soil_pH,soil_oc_pct,soil_clay_pct,soil_silt_pct,soil_fe_mg_kg,soil_al_mg_kg,soil_mn_mg_kg,soil_caco3_pct,soil_doc_mg_l,soil_ssa_m2_g,soil_silt_clay_pct
+ALM soil,ALM,5.5,1.6,11.0,35.0,1010.0,400.0,200.0,2.0,15.0,2.0,46.0
+DELTA2 soil,DELTA2,8.0,7.7,34.0,52.0,2970.0,230.0,330.0,51.0,39.0,6.5,86.0
+OVI01 soil,OVI01,5.2,9.4,19.0,40.0,4520.0,380.0,390.0,3.0,250.0,1.8,59.0
+UIAR soil,UIAR,5.8,27.0,3.0,51.0,6500.0,1730.0,560.0,0.2,180.0,0.5,54.0
+BRA soil,BRA,5.7,32.0,2.0,63.0,12400.0,1030.0,600.0,2.0,175.0,0.6,65.0
+DUBLIN soil,DUBLIN,5.7,39.0,1.3,78.0,10600.0,170.0,1440.0,1.6,290.0,0.6,79.3
+KOM soil,KOM,5.7,41.0,1.1,79.0,19700.0,480.0,390.0,0.5,190.0,0.8,80.1

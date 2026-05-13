@@ -1,0 +1,14 @@
+﻿feature,mean_abs_shap
+chain_length_cf2,0.81507057
+soil_oc_pct,0.18220714
+functional_group_sulfonate,0.041440565
+soil_clay_pct,0.030573413
+soil_pH,0.025530344
+soil_silt_pct,0.017286753
+soil_fe_mg_kg,0.010942273
+soil_mn_mg_kg,0.009613321
+soil_doc_mg_l,0.008452491
+soil_al_mg_kg,0.007450815
+soil_caco3_pct,0.006293801
+soil_silt_clay_pct,0.0015353473
+soil_ssa_m2_g,0.00045716896

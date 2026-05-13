@@ -1,0 +1,3 @@
+﻿feature_left,feature_right,mean_abs_interaction,interaction_rank,interaction_percentile
+chain_length_cf2,soil_oc_pct,0.034487925469875336,1,1.0
+soil_pH,functional_group_sulfonate,0.003494077594950795,11,0.8717948717948718

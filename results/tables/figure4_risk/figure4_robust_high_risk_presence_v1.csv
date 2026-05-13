@@ -1,0 +1,21 @@
+﻿dtxsid,preferredName,casrn,common_abbreviation,base_median,base_q75,no_tier_c_median,pca_weight_median,median_scheme_hit_count,all_scheme_hit_count,strict_threshold_survivor,stability_flag
+DTXSID30190948,"Perfluoro-1,4-diiodobutane",375-50-8,,1,1,1,1,3,4,True,robust_high_risk
+DTXSID20335129,"1,6-Dibromododecafluorohexane",918-22-9,,1,0,1,1,3,3,False,robust_high_risk
+DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,,1,0,1,1,3,3,False,robust_high_risk
+DTXSID90880156,"1-Iodo-1H,1H,2H,2H-perfluorononane",2043-52-9,,1,0,1,1,3,3,False,robust_high_risk
+DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,,1,0,1,1,3,3,False,robust_high_risk
+DTXSID20880144,Ethyl pentafluoropropionyl acetate,663-35-4,,1,0,1,1,3,3,False,robust_high_risk
+DTXSID40187142,Pentadecafluorooctanoyl chloride,335-64-8,,1,0,1,1,3,3,False,robust_high_risk
+DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,,1,0,1,1,3,3,False,robust_high_risk
+DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,,1,0,1,1,3,3,False,robust_high_risk
+DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,,1,0,1,1,3,3,False,robust_high_risk
+DTXSID5063235,(Perfluoroheptyl)methyl methacrylate,3934-23-4,,0,0,1,1,2,2,False,conditional_high_risk
+DTXSID9038840,(Perfluorohexyl)ethyl acrylate,17527-29-6,,1,0,0,1,2,2,False,conditional_high_risk
+DTXSID20440585,1-(Perfluorohexyl)octane,133331-77-8,,1,0,0,1,2,2,False,conditional_high_risk
+DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,,1,0,1,0,2,2,False,conditional_high_risk
+DTXSID9059969,"1H-Perfluoro-1,1-propanediol",422-63-9,,1,0,0,1,2,2,False,conditional_high_risk
+DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,,1,0,0,1,2,2,False,conditional_high_risk
+DTXSID60238701,Perfluoropinacol,918-21-8,,1,0,0,1,2,2,False,conditional_high_risk
+DTXSID20379947,2-(Perfluorohexyl)ethanethiol,34451-26-8,,0,0,1,0,1,1,False,single_scheme_only
+DTXSID10379991,3-(Perfluorooctyl)propanol,1651-41-8,,0,0,1,0,1,1,False,single_scheme_only
+DTXSID40880025,Sodium perfluorooctanoate,335-95-5,,0,0,1,0,1,1,False,single_scheme_only

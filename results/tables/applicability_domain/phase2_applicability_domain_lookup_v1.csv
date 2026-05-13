@@ -1,0 +1,18 @@
+﻿source_label,pfas_name,normalized_key,match_type,matched,dtxsid,preferredName,casrn,common_abbreviation
+strict,PFBA,pfba,common_abbreviation,True,DTXSID4059916,Perfluorobutanoic acid,375-22-4,PFBA
+strict,PFBS,pfbs,common_abbreviation,True,DTXSID5030030,Perfluorobutanesulfonic acid,375-73-5,PFBS
+strict,PFDoA,pfdoa,common_abbreviation,True,DTXSID8031861,Perfluorododecanoic acid,307-55-1,PFDoA
+strict,PFHxA,pfhxa,common_abbreviation,True,DTXSID3031862,Perfluorohexanoic acid,307-24-4,PFHxA
+strict,PFHxS,pfhxs,common_abbreviation,True,DTXSID7040150,Perfluorohexanesulfonic acid,355-46-4,PFHxS
+strict,PFNA,pfna,common_abbreviation,True,DTXSID8031863,Perfluorononanoic acid,375-95-1,PFNA
+strict,PFOA,pfoa,common_abbreviation,True,DTXSID8031865,Perfluorooctanoic acid,335-67-1,PFOA
+strict,PFOS,pfos,common_abbreviation,True,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,PFOS
+exploratory_only,6:2 FTAB,62ftab,unmatched,False,,,,
+exploratory_only,PFOAB,pfoab,unmatched,False,,,,
+exploratory_only,PFOSB,pfosb,unmatched,False,,,,
+exploratory_only,PFPeS,pfpes,unmatched,False,,,,
+exploratory_only,SPrAmPr-FPeSA,spramprfpesa,unmatched,False,,,,
+exploratory_only,SPrAmPr-FPeSAPrS,spramprfpesaprs,unmatched,False,,,,
+exploratory_only,diOHPrAm-MeOHPr-FPeSA,diohprammeohprfpesa,unmatched,False,,,,
+exploratory_only,diOHPrAm-MeOHPr-FPeSAPrS,diohprammeohprfpesaprs,unmatched,False,,,,
+exploratory_only,diOHPrAm-MeOHPr-FPrSA,diohprammeohprfprsa,unmatched,False,,,,

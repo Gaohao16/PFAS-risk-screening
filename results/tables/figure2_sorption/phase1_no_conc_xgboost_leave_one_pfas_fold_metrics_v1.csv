@@ -1,0 +1,9 @@
+﻿model,cv_scheme,holdout_group,group_col,train_rows,test_rows,rmse,mae,r2,device
+xgboost,leave_one_pfas_out,PFBA,pfas_name,49,7,0.4801006094394112,0.4527632779938834,-3.7322177014449753,cuda
+xgboost,leave_one_pfas_out,PFBS,pfas_name,49,7,0.3470744425478011,0.299838867350987,-0.2646173371295848,cuda
+xgboost,leave_one_pfas_out,PFDoA,pfas_name,49,7,1.3010872648451788,1.2942623535156252,-19.12236155257841,cuda
+xgboost,leave_one_pfas_out,PFHxA,pfas_name,49,7,0.2912417560102046,0.2249894985198974,-0.524388705099962,cuda
+xgboost,leave_one_pfas_out,PFHxS,pfas_name,49,7,0.4814585032151745,0.41429081591197425,-0.8302495323382737,cuda
+xgboost,leave_one_pfas_out,PFNA,pfas_name,49,7,0.3449842846586922,0.33049182575770786,0.13360235555169775,cuda
+xgboost,leave_one_pfas_out,PFOA,pfas_name,49,7,0.2408434336281947,0.21998142815998625,0.7190497546995667,cuda
+xgboost,leave_one_pfas_out,PFOS,pfas_name,49,7,0.4380522200120832,0.426689616884504,-1.2071031579982034,cuda
